@@ -1,0 +1,12 @@
+node_modules/
+.wrangler/
+.DS_Store
+# Zugangsdaten und eigene Fotos gehören nicht ins Repo
+.env*
+.dev.vars*
+*.HEIC
+*.heic
+*.JPG
+*.jpg
+*.jpeg
+*.mov

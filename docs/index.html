@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ElderPad: Kalender für Menschen mit Demenz</title>
+<meta name="description" content="Ein Wandkalender auf einem alten iPad für Menschen mit Demenz, dazu ein Dashboard für Angehörige und Pflege.">
+<link rel="stylesheet" href="fonts/atkinson.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fbf7ef;color:#0d0f12;font:20px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:clamp(28px,6vw,72px) 20px}
+h1{font-size:clamp(44px,8vw,84px);line-height:1;margin:0 0 .3em}
+h2{font-size:1.6em;line-height:1.2;margin:0 0 .3em}
+p{max-width:38em;margin:0 0 1em}
+.lead{font-size:1.25em}
+section{margin-top:64px}
+img{display:block;width:100%;height:auto;border:2px solid #d9d2c4;border-radius:16px;margin-top:24px}
+a{color:#1d4e89}
+a.knopf{display:inline-block;background:#1d4e89;color:#fff;font-weight:700;text-decoration:none;padding:.6em 1.1em;border-radius:12px}
+a:focus-visible{outline:3px solid #ff7300;outline-offset:3px}
+.klein{color:#3d424a;font-size:.9em}
+</style>
+</head>
+<body>
+<main>
+<h1>ElderPad</h1>
+<p class="lead">Ein altes iPad an der Wand zeigt Menschen mit Demenz, welcher Tag ist und was heute ansteht. Die Familie trägt Termine und Fotos einfach auf dem iPhone ein.</p>
+<section>
+<h2>ElderPad an der Wand</h2>
+<p>Wochentag, Datum, große Uhr, Wetter und die Termine des Tages. Was vorbei ist, wird grau. Im Hintergrund wechseln Familienfotos, in der Demo sind es gezeichnete Landschaften.</p>
+<a class="knopf" href="elderpad.html">Demo öffnen</a>
+<img src="bilder/elderpad.png" width="1366" height="1024" alt="ElderPad mit Datum, Uhrzeit, Wetter und den Terminen des Tages">
+</section>
+<section>
+<h2>ElderPadFamily für Angehörige und Pflege</h2>
+<p>Termine mit Infos und Änderungswünschen, wiederkehrende Aufgaben, Einkaufsliste und wichtige Ansprechpartner. Oben in der Demo wechselst du zwischen Verwaltung, Angehörigen und Pflege.</p>
+<a class="knopf" href="elderpadfamily.html">Demo öffnen</a>
+<img src="bilder/elderpadfamily.png" width="900" height="1000" alt="ElderPadFamily mit Terminen, Aufgaben und Änderungswünschen">
+</section>
+<section>
+<h2>Selbst einrichten</h2>
+<p>Code und Anleitungen liegen im GitHub-Repo von ElderPad.</p>
+<p class="klein">Alle Namen und Termine sind erfunden. ElderPad ist ein privates Projekt, kein Medizinprodukt und kein Notruf.</p>
+</section>
+</main>
+</body>
+</html>
